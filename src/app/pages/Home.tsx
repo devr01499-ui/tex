@@ -11,11 +11,11 @@ import {
 } from 'lucide-react';
 
 import { Seo } from '../components/Seo';
-import { WebsiteChatbot } from '../components/WebsiteChatbot';
+import { ChatWidget } from '../components/chatbot';
 
 export function Home() {
   const features = [
-  import { ChatWidget } from '../components/chatbot';
+    {
       icon: Zap,
       title: 'Lightning Fast Automation',
       description:
@@ -679,8 +679,7 @@ export function Home() {
       </section>
 
     {/* Floating Chatbot */}
-
-    <WebsiteChatbot />
+    <ChatWidget />
   </div>
  );
 }
